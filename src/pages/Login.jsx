@@ -21,6 +21,7 @@ export default function Login() {
                 <button className="bg-blue-700 text-white w-50 flex text-center mx-auto cursor-pointer h-12 items-center justify-center rounded-lg">Login</button>
             </form>
             <p className="mt-5">Don't have an account? <Link to={"/register"} className="text-blue-700">Register instead</Link></p>
+            <Link to={"/dashboard"}>To Dashboard</Link>
         </div>
     )
 }
